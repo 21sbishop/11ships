@@ -1,0 +1,79 @@
+/* ============================================================
+   MEDIUM.CSS — Tablet styles (min-width: 35rem / 560px)
+   ============================================================ */
+
+@media only screen and (min-width: 35rem) {
+
+    /* Header */
+    .site-title {
+        font-size: 2.2rem;
+    }
+
+    .title-accent {
+        display: inline;
+        margin-left: 0.5rem;
+    }
+
+    .site-subtitle {
+        font-size: 0.7rem;
+    }
+
+    /* Nav */
+    .ship-nav {
+        padding: 1rem 1.5rem;
+    }
+
+    .nav-btn {
+        font-size: 0.6rem;
+        padding: 0.5rem 0.9rem;
+    }
+
+    /* Main */
+    .main-content {
+        padding: 2rem 1.5rem;
+    }
+
+    /* Ship display: two-column layout */
+    .ship-display {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        align-items: start;
+    }
+
+    .ship-image-wrap {
+        aspect-ratio: 4 / 3;
+    }
+
+    .ship-name {
+        font-size: 1.6rem;
+    }
+
+    .ship-specs {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    /* Welcome screen */
+    .welcome-screen {
+        padding: 5rem 2rem;
+    }
+
+    .welcome-icon {
+        font-size: 4rem;
+    }
+
+    .welcome-screen h2 {
+        font-size: 1.1rem;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 1.2rem 1.5rem;
+    }
+
+    .footer-name,
+    .footer-assignment {
+        font-size: 0.65rem;
+    }
+
+} /* end media query */

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico">
+    <title>Star Wars Starship Database</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Exo+2:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/small.css">
+    <link rel="stylesheet" href="css/medium.css">
+    <link rel="stylesheet" href="css/large.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="header-emblem">&#9670;</div>
+            <h1 class="site-title">Starship<span class="title-accent">Database</span></h1>
+            <p class="site-subtitle">Galactic Fleet Intelligence</p>
+        </div>
+    </header>
+
+    <nav class="ship-nav" id="ship-nav" aria-label="Starship Navigation">
+        <p class="nav-loading">Loading fleet data&hellip;</p>
+    </nav>
+
+    <main class="main-content" id="main-content">
+        <div class="welcome-screen" id="welcome-screen">
+            <div class="welcome-icon">&#11835;</div>
+            <h2>Select a vessel to begin</h2>
+            <p>Choose a starship from the navigation above to view its profile and image.</p>
+        </div>
+
+        <section class="ship-display" id="ship-display" hidden>
+            <div class="ship-image-wrap">
+                <img id="ship-img" src="" alt="" />
+                <div class="ship-img-overlay"></div>
+            </div>
+            <div class="ship-info">
+                <p class="ship-class-label" id="ship-class"></p>
+                <h2 class="ship-name" id="ship-name"></h2>
+                <ul class="ship-specs" id="ship-specs"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-name">Spencer Bishop</p>
+            <span class="footer-divider">&#10022;</span>
+            <p class="footer-assignment">Unit 11 &mdash; Starship Database</p>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

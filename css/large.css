@@ -1,0 +1,84 @@
+/* ============================================================
+   LARGE.CSS — Desktop styles (min-width: 60rem / 960px)
+   ============================================================ */
+
+@media only screen and (min-width: 60rem) {
+
+    /* Header */
+    .site-title {
+        font-size: 2.8rem;
+    }
+
+    .site-subtitle {
+        font-size: 0.75rem;
+        letter-spacing: 0.4em;
+    }
+
+    .header-emblem {
+        font-size: 2rem;
+    }
+
+    /* Nav */
+    .ship-nav {
+        padding: 1.25rem 2rem;
+    }
+
+    .nav-btn {
+        font-size: 0.62rem;
+        padding: 0.55rem 1rem;
+    }
+
+    /* Main */
+    .main-content {
+        padding: 2.5rem 2rem;
+    }
+
+    /* Ship display: image larger, info stacks specs 2-col */
+    .ship-display {
+        grid-template-columns: 3fr 2fr;
+        gap: 2.5rem;
+        align-items: start;
+    }
+
+    .ship-image-wrap {
+        aspect-ratio: 16 / 10;
+    }
+
+    .ship-name {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .ship-specs {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.8rem 1.2rem;
+    }
+
+    .ship-info {
+        padding: 1.75rem 1.75rem 2rem;
+    }
+
+    /* Welcome screen */
+    .welcome-screen {
+        padding: 6rem 2rem;
+    }
+
+    .welcome-icon {
+        font-size: 5rem;
+    }
+
+    .welcome-screen h2 {
+        font-size: 1.2rem;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 1.5rem 2rem;
+    }
+
+    .footer-name,
+    .footer-assignment {
+        font-size: 0.7rem;
+    }
+
+} /* end media query */
